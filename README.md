@@ -33,7 +33,7 @@ npx zenn new:book --slug book_slug_name
 ### プレビュー
 
 ```shell
-npx zenn preview
+bun run preview
 ```
 
 ## ディレクトリ構造
