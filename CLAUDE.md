@@ -14,3 +14,4 @@
 - 転載メッセージ末尾に絵文字（👇 など）を置かない（画面幅によって絵文字だけ折り返して見た目が崩れる）
 - 公開フロー: `published: false` で作成 → `bun run preview` で確認 → `published: true` にして push で公開
 - `published` の変更・commit・push はユーザーの明示指示があるまで行わないこと
+  - 例外: 依存の更新（`package.json` と `bun.lock` だけを変える commit）は、月 1 回の依存の更新が commit と push まで行ってよい。記事のファイルには触らず、書きかけの変更や push していない commit があるときは上げずに飛ばす
