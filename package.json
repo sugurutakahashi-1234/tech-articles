@@ -6,11 +6,10 @@
   },
   "scripts": {
     "preinstall": "npx only-allow bun",
-    "preview": "zenn preview",
+    "preview": "bunx zenn-cli preview",
     "prepare": "lefthook install"
   },
   "devDependencies": {
-    "lefthook": "^2.3.3",
-    "zenn-cli": "^0.5.20"
+    "lefthook": "^2.3.3"
   }
 }

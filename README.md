@@ -19,7 +19,7 @@ Zenn のアカウントと紐付けられているこのリポジトリの [arti
 ### 新しい記事の作成
 
 ```shell
-npx zenn new:article
+bunx zenn-cli new:article
 ```
 
 ※ 記事のファイル名（slug）は後から変更するとURLが変わってしまうため、作成時に適切な名前を設定することを推奨します。
@@ -27,7 +27,7 @@ npx zenn new:article
 ### 新しい本の作成
 
 ```shell
-npx zenn new:book --slug book_slug_name
+bunx zenn-cli new:book --slug book_slug_name
 ```
 
 ### プレビュー
