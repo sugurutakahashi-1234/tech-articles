@@ -1,4 +1,6 @@
-# Project Claude Code instructions
+# tech-articles
+
+Zenn に投稿する記事を管理する公開リポジトリ。このファイルは AI エージェント向けのルールを持ち、CLAUDE.md はこのファイルへのリンク。記事の作成とプレビューのコマンドは README.md にある。
 
 ## 記事執筆について
 - 記事を書く・修正する際は、明示的な指示がない限り他の記事を参考にしないこと
@@ -6,7 +8,7 @@
 
 ## 転載記事について（ZENSHIN 技術ブログからのクロスポスト）
 - `articles/` には [ZENSHIN 技術ブログ](https://tech.zenshin-inc.co.jp/)からの転載記事が含まれる（冒頭に転載メッセージがあるもの）
-- 手順・変換ルールの正本は zenshin-tech リポジトリの `zenn-crosspost` スキル（`docs/agent-instructions/skills/zenn-crosspost/`）。ここには最小限の規約のみ置く
+- 手順・変換ルールの正本は、ZENSHIN 技術ブログのソースがあるリポジトリの `zenn-crosspost` スキル。ここには最小限の規約のみ置く
 - 転載記事は冒頭の `:::message` による転載表記 + 元記事（tech.zenshin-inc.co.jp）リンクが必須。Zenn は外部 canonical を張れないため、これを消すと検索・AI 検索の入口を Zenn 側に奪われる
 - 全量転載はしない。対外発信したい代表作のみユーザーが選択して転載する
 - 転載記事は公開時点のスナップショット扱い。元記事を更新しても Zenn 版への追従義務は負わない
