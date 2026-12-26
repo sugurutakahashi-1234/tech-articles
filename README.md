@@ -47,3 +47,4 @@ bun run preview
         ├── cover.png   # カバー画像
         ├── example1.md # 第1章
         └── example2.md # 第2章
+```
